@@ -1,0 +1,13 @@
+{
+  "include": ["src", "tests"],
+  "exclude": [".venv", "__pycache__", ".git"],
+  "pythonVersion": "3.11",
+  "pythonPlatform": "Windows",
+  "typeCheckingMode": "basic",
+  "reportMissingImports": true,
+  "reportMissingTypeStubs": false,
+  "reportGeneralTypeIssues": true,
+  "analysis": {
+    "extraPaths": ["./src", "./tests"]
+  }
+}
